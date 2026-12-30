@@ -1,8 +1,8 @@
 /*
-* Program : 
+* Program : Daftar Nama Mahasiswa
 * Nama : Syahda Apriyanti Utami
 * NIM : 12046126011
-* Deskripsi : ()
+* Deskripsi : (Array of string + sorting)
 */
 
 
